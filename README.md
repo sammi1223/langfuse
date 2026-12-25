@@ -1,3 +1,6 @@
+> **[Release comparison](./local-reports) · Added in the sammi1223 fork**  
+> Compare p95 latency and mean cost across two Langfuse releases. Download [index.html](./local-reports/index.html) and open it locally to try the synthetic sample. [Tests](./local-reports/report.test.cjs) · [Upstream](https://github.com/langfuse/langfuse)
+
 <img width="2400" height="600" alt="Langfuse by ClickHouse" src=".github/readme-banner.png" />
 
 <div align="center">
